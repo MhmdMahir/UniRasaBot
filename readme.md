@@ -63,3 +63,8 @@ The project is still evolving and requires further tuning, optimization, securit
 
 I would not encourage developers to directly reuse the repository as-is. However, if you plan to upgrade, experiment, or contribute improvements, feel free to explore the project and share feedback or issues.
 
+## Beginner documentation
+
+- [Project overview and architecture](docs/01-project-overview.md)
+- [Windows installation and configuration](docs/02-installation-guide.md)
+- [Usage, testing, troubleshooting and recovery](docs/03-usage-testing-recovery.md)
